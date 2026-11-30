@@ -1,5 +1,5 @@
 from .config import Employee
-from . import excel_constants
+from payslip_constants import excel_constants
 from typing import Optional, Union
 from openpyxl.cell.cell import Cell
 from openpyxl.worksheet.worksheet import Worksheet

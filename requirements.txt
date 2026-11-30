@@ -32,6 +32,7 @@ openpyxl==3.1.5
 packaging==26.3
 pandocfilters==1.5.1
 parso==0.8.7
+payslip_constants==0.1.0
 pdfminer.six==20260107
 pdfplumber==0.11.10
 pexpect==4.9.0
