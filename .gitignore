@@ -139,11 +139,9 @@ dmypy.json
 cython_debug/
 
 Files
-Payslips/
 # Templates/
 # *.docx
 PDFs/
 Master Pdf/
-data/
 
 .vscode/
