@@ -1,4 +1,4 @@
-from . import excel_constants
+from payslip_constants import excel_constants
 
 class Employee():
 

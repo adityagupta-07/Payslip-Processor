@@ -3,7 +3,7 @@ from docxtpl import DocxTemplate
 from pathlib import Path
 from .config import Employee
 from .directories import PathConfig
-from . import excel_constants, docx_constants
+from payslip_constants import excel_constants, docx_constants
 
 
 def fill_placeholders_in_docx(employee_obj: Employee) -> dict:
