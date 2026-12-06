@@ -1,16 +1,16 @@
-from .excel_reader import (
+from .readers.excel_reader import (
     validate_file_path,
     load_workbook,
     get_active_sheet,
     load_excel_file,
 )
-from .employee_parser import (
+from .core.employee_parser import (
     get_employee_block,
     get_details_per_employee,
     matching_row_numbers,
     normalize_cell_value,
 )
-from .docx_generator import (
+from .generators.docx_generator import (
     get_month_name, 
     get_year, 
     employee_has_id, 
@@ -19,14 +19,14 @@ from .docx_generator import (
     get_destination_file_path
 
 )
-from .password_protect_pdf import (
+from .security.password_protect_pdf import (
     get_payslip_paths,
     extract_pan_from_pdf,
     extract_pan_from_table,
     get_next_non_empty_value,
     protect_pdf,
 )
-from .pdf_converter import (
+from .generators.pdf_converter import (
     append_pdf,
     build_libreoffice_command,
     create_master_pdf,

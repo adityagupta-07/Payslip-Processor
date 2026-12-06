@@ -4,7 +4,7 @@ import pytest
 from openpyxl import Workbook
 from pypdf import PdfReader, PdfWriter
 
-from src import get_payslip_paths, extract_pan_from_pdf, extract_pan_from_table, get_next_non_empty_value, protect_pdf
+from src.payslip_processor import get_payslip_paths, extract_pan_from_pdf, extract_pan_from_table, get_next_non_empty_value, protect_pdf
 
 
 def create_pdf(file_path: Path, text: str = "Test PDF") -> None:

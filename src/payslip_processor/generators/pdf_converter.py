@@ -1,5 +1,5 @@
 import pymupdf, subprocess
-from .directories import PathConfig
+from ..writers.directories import PathConfig
 from pathlib import Path
 from docx2pdf import convert
 

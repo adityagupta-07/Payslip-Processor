@@ -1,8 +1,8 @@
 import pytest
 from openpyxl import Workbook
 
-from src import get_employee_block, get_details_per_employee, matching_row_numbers, normalize_cell_value
-from src.config import Employee
+from src.payslip_processor import get_employee_block, get_details_per_employee, matching_row_numbers, normalize_cell_value
+from payslip_processor.config.config import Employee
 
 
 @pytest.fixture
