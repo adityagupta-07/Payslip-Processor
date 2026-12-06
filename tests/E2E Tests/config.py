@@ -1,11 +1,6 @@
 from pathlib import Path
 
 
-def clean_path(text: str) -> Path:
-    """Turn str path into a Path."""
-    return Path(text.strip().strip('"'))
-
-
 def find_employee_folders(payslips_folder: Path, year: str) -> list[str]:
     """List of names of the folders inside payslips_folder that contain a folder named year like '2083-84')."""
     emp_folders_list = []
@@ -29,11 +24,13 @@ class Inputs:
         Employee folders with '2083-84' and '2082-83' will be included."""
         return find_employee_folders(self.payslips_folder, self.year)
 
+TESTS_FOLDER = Path(__file__).resolve().parent.parent
 
 def ask_for_inputs() -> Inputs:
-    """Ask for the inputs."""
-    excel_file = clean_path(input("Enter Excel file path: "))
-    payslips_folder = clean_path(input("Enter Payslips folder path (contains the 'Emp_...' folders): "))
-    year = input("Year folder name (e.g. 2083-84): ").strip()
+    """Load inputs automatically."""
 
-    return Inputs(excel_file, payslips_folder, year)
+    return Inputs(
+        (TESTS_FOLDER / "data" / "Payslip May.xlsx"),
+        (TESTS_FOLDER / "data" / "Payslips"),
+        year = (TESTS_FOLDER / "data" / "Year.txt").read_text().strip()
+    )
