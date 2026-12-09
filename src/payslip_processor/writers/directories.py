@@ -3,7 +3,7 @@ from pathlib import Path
 class PathConfig:
     def __init__(self, output_folder_path):
 
-        base_dir = Path(__file__).resolve().parent
+        base_dir = Path(__file__).resolve().parent.parent
         
         # self.output_folder_path = Path("/app/Payslip_Processor")
         self.output_folder_path = Path(output_folder_path) / "Ultra Payslips"

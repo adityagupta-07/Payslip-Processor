@@ -2,14 +2,14 @@ from datetime import datetime
 from pathlib import Path
 import platform
 import sys
-from .config import Employee
-from .directories import PathConfig, output_folder_by_user, local_sharepoint_folder_by_user
-from .excel_reader import user_input, load_excel_file
-from .password_protect_pdf import password_protect_pdfs
-from .docx_generator import fill_placeholders_in_docx, docx_creation
+from ..config.config import Employee
+from ..writers.directories import PathConfig, output_folder_by_user, local_sharepoint_folder_by_user
+from ..readers.excel_reader import user_input, load_excel_file
+from ..security.password_protect_pdf import password_protect_pdfs
+from ..generators.docx_generator import fill_placeholders_in_docx, docx_creation
 from .employee_parser import get_details_per_employee, get_employee_block
-from .pdf_converter import master_pdf_creation, batch_convert_docx_to_pdf, batch_convert_docx_to_pdf_on_win
-from .write_files_into_local_sharepoint_folder import write_files_locally_in_sharepoint_folder
+from ..generators.pdf_converter import master_pdf_creation, batch_convert_docx_to_pdf, batch_convert_docx_to_pdf_on_win
+from ..writers.write_files_into_local_sharepoint_folder import write_files_locally_in_sharepoint_folder
 
 
 def get_input_file(
