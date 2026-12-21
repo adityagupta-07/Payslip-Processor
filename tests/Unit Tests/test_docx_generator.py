@@ -1,9 +1,9 @@
 from datetime import datetime
 import pytest
 
-from src import get_month_name, get_year, employee_has_id, employee_has_id, get_file_name, get_template_file_path, get_destination_file_path
-from src.config import Employee
-from src.directories import PathConfig
+from src.payslip_processor import get_month_name, get_year, employee_has_id, employee_has_id, get_file_name, get_template_file_path, get_destination_file_path
+from payslip_processor.config.config import Employee
+from payslip_processor.writers.directories import PathConfig
 from payslip_constants import excel_constants
 
 

@@ -4,7 +4,7 @@ import pytest
 
 from config import Inputs, ask_for_inputs
 from helpers import write_result_files
-from src.payslip_runner import generate_payslips
+from payslip_processor.core.payslip_runner import generate_payslips
 
 
 @pytest.fixture(scope="session")

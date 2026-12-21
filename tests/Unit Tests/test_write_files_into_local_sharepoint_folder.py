@@ -1,7 +1,7 @@
 from pathlib import Path
 from types import SimpleNamespace
 import pytest
-from src import write_files_into_local_sharepoint_folder as write_sharepoint_files
+from payslip_processor.writers import write_files_into_local_sharepoint_folder as write_sharepoint_files
 
 
 def make_paths(folder: Path) -> SimpleNamespace:

@@ -1,4 +1,4 @@
-from .config import Employee
+from ..config.config import Employee
 from payslip_constants import excel_constants
 from typing import Optional, Union
 from openpyxl.cell.cell import Cell

@@ -1,6 +1,6 @@
 import json
 from flask import Flask, Response, jsonify, request
-from .payslip_runner import generate_payslips
+from ..core.payslip_runner import generate_payslips
 
 app = Flask(__name__, static_folder="static", static_url_path="")
 

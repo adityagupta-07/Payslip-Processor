@@ -1,7 +1,7 @@
 from pathlib import Path
 import pytest
 import pymupdf
-from src import append_pdf, build_libreoffice_command, create_master_pdf, create_master_pdf_path, get_docx_files, get_pdf_files, save_master_pdf
+from src.payslip_processor import append_pdf, build_libreoffice_command, create_master_pdf, create_master_pdf_path, get_docx_files, get_pdf_files, save_master_pdf
 
 def test_get_docx_files_returns_docx_files(tmp_path: Path):
     (tmp_path / "one.docx").touch()

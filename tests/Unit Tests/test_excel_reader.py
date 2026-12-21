@@ -3,7 +3,7 @@ import openpyxl
 from openpyxl import Workbook
 from pathlib import Path
 
-from src import validate_file_path, load_workbook, get_active_sheet, load_excel_file
+from src.payslip_processor import validate_file_path, load_workbook, get_active_sheet, load_excel_file
 
 
 def test_validate_file_path_xlsx(tmp_path):

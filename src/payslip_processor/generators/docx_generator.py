@@ -1,8 +1,8 @@
 import shutil
 from docxtpl import DocxTemplate
 from pathlib import Path
-from .config import Employee
-from .directories import PathConfig
+from ..config.config import Employee
+from ..writers.directories import PathConfig
 from payslip_constants import excel_constants, docx_constants
 
 

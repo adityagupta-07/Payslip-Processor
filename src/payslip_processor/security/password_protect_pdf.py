@@ -1,7 +1,7 @@
 from pathlib import Path
 import pdfplumber
 from pypdf import PdfReader, PdfWriter
-from .directories import PathConfig
+from ..writers.directories import PathConfig
 
 def get_payslip_paths(folder_path: str | Path) -> list[Path]:
     """Return all files in the payslip folder."""
