@@ -26,6 +26,6 @@ jobs:
 
       - run: pyinstaller --onefile --name payslip --paths src --add-data "src/payslip_processor/templates:payslip_processor/templates" --add-data "src/payslip_processor/web/static:payslip_processor/web/static" src/payslip_processor/__main__.py
 
-      - run: gh release create "$env:GITHUB_REF_NAME" dist/payslip.exe --generate-notes
+      - run: gh release create "$env:GITHUB_REF_NAME" dist/Payslip-Processor.exe --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}
