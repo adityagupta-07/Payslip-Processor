@@ -23,6 +23,13 @@ jobs:
             requirements.txt
             tests/requirements-dev.txt
 
+      - name: Get latest payslip_constants wheel
+        run: |
+          gh release download --repo adityagupta-07/Payslip-Constants --pattern "*.whl" --dir wheels
+          pip install wheels/*.whl
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
@@ -44,6 +51,13 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.14"
+
+      - name: Get latest payslip_constants wheel
+        run: |
+          gh release download --repo adityagupta-07/Payslip-Constants --pattern "*.whl" --dir wheels
+          pip install wheels/*.whl
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Install dependencies
         run: |

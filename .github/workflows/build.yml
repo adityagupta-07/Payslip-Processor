@@ -20,11 +20,18 @@ jobs:
         with:
           python-version: "3.14"
 
+      - name: Get latest payslip_constants wheel
+        run: |
+          gh release download --repo adityagupta-07/Payslip-Constants --pattern "*.whl" --dir wheels
+          pip install (Get-ChildItem wheels/*.whl).FullName
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - run: pip install -r requirements.txt
 
       - run: pip install pyinstaller
 
-      - run: pyinstaller --onefile --name payslip --paths src --add-data "src/payslip_processor/templates:payslip_processor/templates" --add-data "src/payslip_processor/web/static:payslip_processor/web/static" src/payslip_processor/__main__.py
+      - run: pyinstaller --onefile --name Payslip-Processor --paths src --add-data "src/payslip_processor/templates:payslip_processor/templates" --add-data "src/payslip_processor/web/static:payslip_processor/web/static" src/payslip_processor/__main__.py
 
       - run: gh release create "$env:GITHUB_REF_NAME" dist/Payslip-Processor.exe --generate-notes
         env:
